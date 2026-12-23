@@ -8,7 +8,7 @@
         "aadharCardNumber": 123456789012,
         "password": "password123"
     },
-    {
+    {                                             
         "name": "Sita Devi",
         "age": 28,
         "mobile": "8765432109",
@@ -52,6 +52,6 @@
         "email": "suresh@example.com",
         "address": "987, MNO Street, UVW City",
         "aadharCardNumber": 678901234567,
-        "password": "password789"
+        "password": "password"
     }
 ]
